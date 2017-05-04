@@ -1,1 +1,1 @@
-Welcome to the csg.js wiki!
+This is work in progress.
