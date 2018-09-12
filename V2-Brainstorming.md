@@ -5,7 +5,7 @@ Major Issues:
 - need complete set of 2D geometry
 - need to rework path to be descriptive
 
-### 2D API
+### 2D API (Declarative)
 
 line()
 
