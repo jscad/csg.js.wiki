@@ -1,3 +1,9 @@
+
+Goals
+- declarative structures
+- API assembles structures
+- Vtrees interpret structures into geometry
+
 ## 2D Shapes and Geometry
 
 Major Issues:
