@@ -1,1 +1,34 @@
-Tow
+## 2D Shapes and Geometry
+
+Major Issues:
+- need complete set of 2D shapes (API)
+- need complete set of 2D geometry
+- need to rework path to be descriptive
+
+### 2D API
+
+line()
+triangle()
+rectangle()
+ellipsis()
+
+
+Currently:
+
+path2: imperative api at odds with the rest ie const path = new Path2() path = path.appendArc(xxxx)
+Future
+
+descriptive : data describes each path segment/ curve that makes up a complex 2D shape
+seperation of concerns : data vs internal representation
+we do not recompute the polygons everytime a different line segment or bezier curve is added
+we describe : [point1, point2, handle1, handle2]
+only distinction between a set of paths and a shape, is whether or not it is closed ?
+not immediate triangulation
+
+Curve types
+
+line : start, end
+arc : start, center, radius, startAngle, endAngle
+quadratic bezier: start, controlPoint1, controlPoint2
+cubic bezier: start, , controlPoint1, controlPoint2, end
+implementation (description)
