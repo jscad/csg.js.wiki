@@ -8,8 +8,11 @@ Major Issues:
 ### 2D API
 
 line()
+
 triangle()
+
 rectangle()
+
 ellipsis()
 
 
