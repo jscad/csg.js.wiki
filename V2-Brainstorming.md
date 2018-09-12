@@ -28,10 +28,8 @@ we describe : [point1, point2, handle1, handle2]
 only distinction between a set of paths and a shape, is whether or not it is closed ?
 not immediate triangulation
 
-Curve types
-
-line : start, end
-arc : start, center, radius, startAngle, endAngle
-quadratic bezier: start, controlPoint1, controlPoint2
-cubic bezier: start, , controlPoint1, controlPoint2, end
-implementation (description)
+path()
+- line : start, end
+- arc : start, center, radius, startAngle, endAngle
+- quadratic bezier: start, controlPoint1, controlPoint2
+- cubic bezier: start, , controlPoint1, controlPoint2, end
