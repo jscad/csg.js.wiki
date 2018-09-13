@@ -21,23 +21,32 @@ triangle
 
 rectangle
 - center
-- radius
+- radius X Y
+
+square
+- center
+- radius X=Y
 
 arc
 - center
-- radius
+- radius X=Y (?)
 - start angle
 - end angle
 - segments
 
 ellipsis
 - center
-- radius
+- radius X Y
 - start angle
 - end angle
 - segments
 
-Note: circle : radius x = radius y
+circle
+- center
+- radius X=Y
+- start angle 0
+- end angle 360
+- segments
 
 Currently:
 
