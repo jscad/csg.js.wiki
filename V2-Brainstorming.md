@@ -48,6 +48,14 @@ circle
 - end angle 360
 - segments
 
+### 2D Geometry 
+
+Ray
+
+Line
+
+Polygon
+
 ## The SVG 2 basic shapes....
 
 Mathematically, these shape elements are equivalent to a ‘path’ element that would construct the same shape. The basic shapes may be stroked, filled and used as clip paths.
