@@ -63,6 +63,19 @@ SVG parameters...
 - cx cy
 - rx ry
 
+## DXF 2D Entities
+- ARC
+- CIRCLE
+- ELLIPSE
+- HATCH
+- HELIX
+- LINE
+- LWPOLYLINE
+- MLINE
+- POLYLINE
+- RAY
+- SUN
+
 ## Paths
 
 Currently:
