@@ -13,14 +13,29 @@ Major Issues:
 
 ### 2D API (Declarative)
 
-line()
+line
+- points 2
 
-triangle()
+triangle
+- points 3
 
-rectangle()
+rectangle
+- center
+- radius
 
-ellipsis()
+arc
+- center
+- radius
+- start angle
+- end angle
+- segments
 
+ellipsis
+- center
+- radius
+- start angle
+- end angle
+- segments
 
 Currently:
 
