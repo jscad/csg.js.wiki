@@ -37,6 +37,8 @@ ellipsis
 - end angle
 - segments
 
+Note: circle : radius x = radius y
+
 Currently:
 
 path2: imperative api at odds with the rest ie const path = new Path2() path = path.appendArc(xxxx)
