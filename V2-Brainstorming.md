@@ -48,6 +48,23 @@ circle
 - end angle 360
 - segments
 
+## The SVG 2 basic shapes....
+
+Mathematically, these shape elements are equivalent to a ‘path’ element that would construct the same shape. The basic shapes may be stroked, filled and used as clip paths.
+
+10.2. The ‘rect’ element
+10.3. The ‘circle’ element  // WHY?
+10.4. The ‘ellipse’ element
+10.5. The ‘line’ element
+10.6. The ‘polyline’ element
+10.7. The ‘polygon’ element
+
+SVG parameters...
+- cx cy
+- rx ry
+
+## Paths
+
 Currently:
 
 path2: imperative api at odds with the rest ie const path = new Path2() path = path.appendArc(xxxx)
