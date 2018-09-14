@@ -79,7 +79,7 @@ Path  (relative and absolute points)
   - lineto x y
   - cubic Bézier 2 control points, end point
   - quadratic Bezier
-  - arc Rex rx ry rotation large sweep
+  - arc radius rx ry rotation large sweep
 
 SVG parameters...
 - cx cy
