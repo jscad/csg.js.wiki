@@ -73,6 +73,9 @@ Mathematically, these shape elements are equivalent to a ‘path’ element that
 - 10.4. The ‘ellipse’ element
 - 10.5. The ‘line’ element
 - 10.6. The ‘polyline’ element
+  - moveto
+  - lineto
+  - bezier
 - 10.7. The ‘polygon’ element
 
 SVG parameters...
