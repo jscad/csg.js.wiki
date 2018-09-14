@@ -21,10 +21,10 @@ Major Issues:
 ### 2D API (Declarative)
 
 line
-- points 2
+- point, point
 
 triangle
-- points 3
+- ??
 
 rectangle
 - center
@@ -45,8 +45,7 @@ ellipsis
 - segments
 
 polygon
-- array of points, where each point is
-  - array of X,Y values
+- array of points
 
 ### 2D API (Aliases)
 
