@@ -1,5 +1,6 @@
 
 Goals
+- consistent clean API for users
 - declarative structures
 - API assembles structures
 - Vtrees interpret structures into geometry
