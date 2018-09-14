@@ -41,12 +41,10 @@ ellipsis
 - end angle
 - segments
 
-circle
-- center
-- radius X=Y
-- start angle 0
-- end angle 360
-- segments
+2D API (Aliases)
+
+circle ==> ellipsis
+- radius R ==> radius: R R
 
 ### 2D Geometry 
 
