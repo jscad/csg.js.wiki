@@ -71,13 +71,15 @@ Mathematically, these shape elements are equivalent to a ‘path’ element that
 - 10.3. The ‘circle’ element  // WHY?
 - 10.4. The ‘ellipse’ element
 - 10.5. The ‘line’ element
-- 10.6. The ‘polyline’ element (relative and absolute points)
+- 10.6. The ‘polyline’ element
+- 10.7. The ‘polygon’ element
+
+Path  (relative and absolute points)
   - moveto x y
   - lineto x y
   - cubic Bézier 2 control points, end point
   - quadratic Bezier
   - arc Rex rx ry rotation large sweep
-- 10.7. The ‘polygon’ element
 
 SVG parameters...
 - cx cy
