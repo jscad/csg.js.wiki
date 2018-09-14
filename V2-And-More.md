@@ -18,6 +18,10 @@ Major Issues:
 - need complete set of 2D geometry
 - need to rework path to be descriptive
 
+Major questions:
+- should all shapes be declared as Path structures? Readable? Useable?
+- what is the separation between API and GEOMETRY?
+
 ### 2D API (Declarative)
 
 line
