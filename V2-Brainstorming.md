@@ -42,7 +42,9 @@ ellipsis
 - segments
 
 polygon
-- array of points, where each point is array of X,Y values
+- array of points, where each point is
+  - array of X,Y values
+  - object with X and Y attributes
 - order is important
 - CCW check is performed 
 
