@@ -117,3 +117,7 @@ path()
 - arc : start, center, radius, startAngle, endAngle
 - quadratic bezier: start, controlPoint1, controlPoint2
 - cubic bezier: start, , controlPoint1, controlPoint2, end
+
+Questions...
+- how to represent in declarative form?
+- is support for relative and absolute points required?
