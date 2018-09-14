@@ -41,7 +41,7 @@ ellipsis
 - end angle
 - segments
 
-## 2D API (Aliases)
+### 2D API (Aliases)
 
 circle ==> ellipsis
 - radius R ==> radius: R R
