@@ -23,10 +23,6 @@ rectangle
 - center
 - radius X Y
 
-square
-- center
-- radius X=Y
-
 arc
 - center
 - radius X=Y (?)
@@ -49,6 +45,9 @@ polygon
 - CCW check is performed 
 
 ### 2D API (Aliases)
+
+square ==> rectangle
+- radius R ==> radius R R
 
 circle ==> ellipsis
 - radius R ==> radius: R R
