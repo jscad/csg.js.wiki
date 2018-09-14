@@ -7,7 +7,7 @@ Goals
 - declarative design structures
   - users can assemble structures via API calls, or direct declarations
 - performance improvements
-  - use arrays for all objects
+  - use arrays for all internal objects, not object attributes
   - caching of structures
   - align objects to WebGL structures
 
