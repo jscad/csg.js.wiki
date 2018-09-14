@@ -75,9 +75,9 @@ Mathematically, these shape elements are equivalent to a ‘path’ element that
 - 10.6. The ‘polyline’ element (relative and absolute points)
   - moveto x y
   - lineto x y
-  - cubic Bézier 2 control points
+  - cubic Bézier 2 control points, end point
   - quadratic Bezier
-  - arc
+  - arc Rex rx ry rotation large sweep
 - 10.7. The ‘polygon’ element
 
 SVG parameters...
