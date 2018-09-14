@@ -30,9 +30,9 @@ rectangle
 - center
 - radius X Y
 
-arc
+arc (alias of ellipsis? Is this correct?)
 - center
-- radius X=Y (?)
+- radius X Y
 - start angle
 - end angle
 - segments
@@ -47,9 +47,6 @@ ellipsis
 polygon
 - array of points, where each point is
   - array of X,Y values
-  - object with X and Y attributes
-- order is important
-- CCW check is performed 
 
 ### 2D API (Aliases)
 
