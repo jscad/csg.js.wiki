@@ -100,17 +100,17 @@ SVG parameters...
 
 ## Paths
 
-Currently:
+### Currently:
 
-path2: imperative api at odds with the rest ie const path = new Path2() path = path.appendArc(xxxx)
-Future
+Class ‘path2’
+- api at odds with the rest ie const path = new Path2() path = path.appendArc(xxxx)
+- points are calculated, and added to data structure
+
+### Future
 
 descriptive : data describes each path segment/ curve that makes up a complex 2D shape
 seperation of concerns : data vs internal representation
-we do not recompute the polygons everytime a different line segment or bezier curve is added
 we describe : [point1, point2, handle1, handle2]
-only distinction between a set of paths and a shape, is whether or not it is closed ?
-not immediate triangulation
 
 path()
 - line : start, end
@@ -121,3 +121,5 @@ path()
 Questions...
 - how to represent in declarative form?
 - is support for relative and absolute points required?
+- is close required? Or computed?
+
