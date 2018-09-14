@@ -30,9 +30,9 @@ rectangle
 - center
 - radius X Y
 
-arc (alias of ellipsis? Is this correct?)
+arc (alias of ellipsis?)
 - center
-- radius X Y
+- radius R ??
 - start angle
 - end angle
 - segments
