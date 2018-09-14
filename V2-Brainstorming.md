@@ -73,9 +73,9 @@ Mathematically, these shape elements are equivalent to a ‘path’ element that
 - 10.4. The ‘ellipse’ element
 - 10.5. The ‘line’ element
 - 10.6. The ‘polyline’ element (relative and absolute points)
-  - moveto
-  - lineto
-  - cubic Bézier
+  - moveto x y
+  - lineto x y
+  - cubic Bézier 2 control points
   - quadratic Bezier
   - arc
 - 10.7. The ‘polygon’ element
