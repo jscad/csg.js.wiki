@@ -2,10 +2,13 @@
 Goals
 - consistent clean API for users
   - function based API, not object
-  - functions operate on arrays, not single objects
+  - consistent parameters; options followed by objects
+  - functions operate on multiple objects, not single objects, i.e. function (...params)
 - declarative design structures
-- API assembles structures
-- Vtrees interpret structures into geometry
+  - users can assemble structures via API calls, or direct declarations
+- performance improvements
+  - use arrays for all objects
+  - caching of structures
 
 ## 2D Shapes and Geometry
 
