@@ -9,6 +9,7 @@ Goals
 - performance improvements
   - use arrays for all objects
   - caching of structures
+  - align objects to WebGL structures
 
 ## 2D Shapes and Geometry
 
